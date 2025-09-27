@@ -1,16 +1,13 @@
-## Hi there 👋
+👋 Hi there, I'm Faraz
 
-<!--
-**Farazfaiyazazar/Farazfaiyazazar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Data Science Student at Cyprus International University
+💻 Passionate about Python, Machine Learning, and Artificial Intelligence
+📊 Currently learning: Deep Learning, Data Analysis, and Algorithms
 
-Here are some ideas to get you started:
+🧠 Convolutional Neural Networks (CNNs) – Image recognition & computer vision tasks
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🧬 Transformers – Modern architectures for NLP and large-scale AI
+
+🧪 Autoencoders & GANs – Unsupervised learning and generative AI
+
+📫 Reach me: farazfayyaz@yahoo.com
