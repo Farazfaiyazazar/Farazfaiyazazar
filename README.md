@@ -1,13 +1,18 @@
-👋 Hi there, I'm Faraz
+Hi, I'm Faraz
 
-🎓 Data Science Student at Cyprus International University
-💻 Passionate about Python, Machine Learning, and Artificial Intelligence
-📊 Currently learning: Deep Learning, Data Analysis, and Algorithms
+Data Science student at Cyprus International University with a strong interest in Python, Machine Learning, and Artificial Intelligence.
 
-🧠 Convolutional Neural Networks (CNNs) – Image recognition & computer vision tasks
+Currently focused on:
 
-🧬 Transformers – Modern architectures for NLP and large-scale AI
+* Deep Learning
+* Data Analysis
+* Algorithms
 
-🧪 Autoencoders & GANs – Unsupervised learning and generative AI
+Areas of interest:
 
-📫 Reach me: farazfayyaz@yahoo.com
+* Convolutional Neural Networks (CNNs) for image recognition and computer vision
+* Transformers for NLP and large-scale AI systems
+* Autoencoders and GANs for unsupervised learning and generative AI
+
+Contact:
+[farazfayyaz@yahoo.com](mailto:farazfayyaz@yahoo.com)
