@@ -1,6 +1,6 @@
 Hi, I'm Faraz
 
-Data Science student at Cyprus International University with a strong interest in Python, Machine Learning, and Artificial Intelligence.
+Junior Data Scientist graduated from Cyprus International University with a strong interest in Python, Machine Learning, and Artificial Intelligence.
 
 Currently focused on:
 
